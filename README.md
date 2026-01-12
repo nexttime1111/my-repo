@@ -1,2 +1,5 @@
 "# My First Git Repository" 
 "This is my first Git repository for training." 
+"" 
+"## Project Description" 
+"This project is for learning Git version control." 
